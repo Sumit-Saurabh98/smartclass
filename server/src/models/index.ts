@@ -1,4 +1,3 @@
-export { Student, IStudent } from './Student';
-export { Teacher, ITeacher } from './Teacher';
+export { User, IUser } from './User';
 export { Class, IClass } from './Class';
 export { Attendance, IAttendance } from './Attendance';
